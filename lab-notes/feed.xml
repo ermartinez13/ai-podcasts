@@ -13,6 +13,14 @@
 <itunes:category text="Technology"/>
 <itunes:block>yes</itunes:block>
 <item>
+<title>Lab Notes: Dec 8, 2026</title>
+<description>Lab Notes: December 1 to 7, 2026&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents&quot;&gt;Anthropic: How Anthropic&#x27;s engineers turn ideas into AI agents (Dec 7)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/&quot;&gt;Google Developers Blog: Longitudinal simulations for evaluating AI health agents (Dec 7)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/&quot;&gt;Google Developers Blog: Catch token misuse with Agent Anomaly Detection (Dec 3)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<enclosure url="https://ermartinez13.github.io/ai-podcasts/lab-notes/episodes/lab-notes-2026-12-08.mp3" length="9024471" type="audio/mpeg"/>
+<guid isPermaLink="false">lab-notes-2026-12-08.mp3</guid>
+<pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+<itunes:duration>1127</itunes:duration>
+</item>
+<item>
 <title>Lab Notes: Dec 1, 2026</title>
 <description>Lab Notes: November 24 to 30, 2026&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.anthropic.com/research/migrating-api-to-rust&quot;&gt;Anthropic: Migrating our Messages API to Rust (Nov 25)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <enclosure url="https://ermartinez13.github.io/ai-podcasts/lab-notes/episodes/lab-notes-2026-12-01.mp3" length="5352855" type="audio/mpeg"/>
