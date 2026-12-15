@@ -13,6 +13,14 @@
 <itunes:category text="Technology"/>
 <itunes:block>yes</itunes:block>
 <item>
+<title>Lab Notes: Dec 15, 2026</title>
+<description>Lab Notes: December 8 to 14, 2026&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://claude.dev/blog/unhobbling-agent-harnesses/&quot;&gt;Anthropic: Unhobbling agent harnesses (Dec 8)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/&quot;&gt;Google Developers Blog: Tuning evaluation metrics to your agent&#x27;s domain (Dec 14)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://claude.dev/blog/our-prs-doubled-every-45-days/&quot;&gt;Anthropic: Our PRs doubled every 45 days. Here&#x27;s how code review kept up. (Dec 8)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<enclosure url="https://ermartinez13.github.io/ai-podcasts/lab-notes/episodes/lab-notes-2026-12-15.mp3" length="7486359" type="audio/mpeg"/>
+<guid isPermaLink="false">lab-notes-2026-12-15.mp3</guid>
+<pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+<itunes:duration>935</itunes:duration>
+</item>
+<item>
 <title>Lab Notes: Dec 8, 2026</title>
 <description>Lab Notes: December 1 to 7, 2026&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents&quot;&gt;Anthropic: How Anthropic&#x27;s engineers turn ideas into AI agents (Dec 7)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/&quot;&gt;Google Developers Blog: Longitudinal simulations for evaluating AI health agents (Dec 7)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/&quot;&gt;Google Developers Blog: Catch token misuse with Agent Anomaly Detection (Dec 3)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <enclosure url="https://ermartinez13.github.io/ai-podcasts/lab-notes/episodes/lab-notes-2026-12-08.mp3" length="9024471" type="audio/mpeg"/>
