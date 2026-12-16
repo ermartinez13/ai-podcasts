@@ -13,6 +13,14 @@
 <itunes:category text="Technology"/>
 <itunes:block>yes</itunes:block>
 <item>
+<title>AI Fortnight: Dec 16, 2026</title>
+<description>AI Fortnight, the podcast: what&#x27;s new, December 13 to 16, 2026</description>
+<enclosure url="https://ermartinez13.github.io/ai-podcasts/episodes/ai-fortnight-2026-12-16.mp3" length="3226455" type="audio/mpeg"/>
+<guid isPermaLink="false">ai-fortnight-2026-12-16.mp3</guid>
+<pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+<itunes:duration>402</itunes:duration>
+</item>
+<item>
 <title>AI Fortnight: Dec 13, 2026</title>
 <description>AI Fortnight, the podcast: what&#x27;s new, December 9 to 13, 2026</description>
 <enclosure url="https://ermartinez13.github.io/ai-podcasts/episodes/ai-fortnight-2026-12-13.mp3" length="3479511" type="audio/mpeg"/>
