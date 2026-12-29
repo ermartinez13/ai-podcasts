@@ -13,6 +13,14 @@
 <itunes:category text="Technology"/>
 <itunes:block>yes</itunes:block>
 <item>
+<title>Lab Notes: Dec 29, 2026</title>
+<description>Lab Notes: December 22 to 28, 2026&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.anthropic.com/research/will-claude-discover-dark-matter&quot;&gt;Anthropic: Will Claude discover dark matter? No, but it can help (a lot) (Dec 22)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://openai.com/index/surprising-agent-behavior-in-eim1&quot;&gt;OpenAI: A Sonnet for Another Machine (Dec 23)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+<enclosure url="https://ermartinez13.github.io/ai-podcasts/lab-notes/episodes/lab-notes-2026-12-29.mp3" length="6855831" type="audio/mpeg"/>
+<guid isPermaLink="false">lab-notes-2026-12-29.mp3</guid>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<itunes:duration>856</itunes:duration>
+</item>
+<item>
 <title>Lab Notes: Dec 22, 2026</title>
 <description>Lab Notes: December 15 to 21, 2026&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://openai.com/index/human-oversight-of-ai-research&quot;&gt;OpenAI: Staying in the loop: Measuring human oversight of agent-mediated AI research (Dec 18)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://claude.dev/blog/rethinking-claude-code-best-practices/&quot;&gt;Anthropic: Rethinking Claude Code best practices (Dec 16)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/&quot;&gt;Google Developers Blog: Self evolving AI in practice: Six emerging enterprise patterns (Dec 18)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.anthropic.com/research/ai-changing-ai-research&quot;&gt;Anthropic: How AI is changing AI research (Dec 21)&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
 <enclosure url="https://ermartinez13.github.io/ai-podcasts/lab-notes/episodes/lab-notes-2026-12-22.mp3" length="7556631" type="audio/mpeg"/>
